@@ -1,6 +1,14 @@
 window.VI = window.VI || { data: {}, register(l) { VI.data[l.id] = l; } };
 // Une ligne par leçon : ajoutez la nouvelle leçon en tête de liste.
 VI.manifest = [ 
+   {
+    "id": "06",
+    "number": 6,
+    "title": "Thời gian",
+    "subtitle": "Le temps",
+    "date": "2026-11-30",
+    "file": "data/lesson-06.js"      
+    },
 {
     "id": "05",
     "number": 5,
